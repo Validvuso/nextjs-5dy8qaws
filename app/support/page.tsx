@@ -1,0 +1,2 @@
+import { Nav } from '@/components/nav';
+export default function Page(){return <main><Nav /><div className="mx-auto max-w-4xl p-6"><h1 className="text-3xl font-bold">Поддержка</h1><ul className="mt-4 list-disc space-y-2 pl-5"><li>Как получить консультацию?</li><li>Сколько стоит документ?</li><li>Какой срок подготовки?</li><li>Как оплатить?</li><li>Куда направят документы?</li></ul><div className="mt-4 rounded-xl border border-gold/30 p-4">Форма обратной связи</div></div></main>}

@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #0C1F3F;
+  color: white;
+  font-family: Inter, sans-serif;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #C9A84C 0%, #f6df91 100%);
+}
