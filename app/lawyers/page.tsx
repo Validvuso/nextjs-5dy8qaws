@@ -1,0 +1,3 @@
+import { Nav } from '@/components/nav';
+const cards=[1,2,3];
+export default function Page(){return <main><Nav /><div className="mx-auto max-w-5xl p-6"><h1 className="text-3xl font-bold">Адвокаты</h1><div className="mt-4 grid gap-4 md:grid-cols-3">{cards.map(i=><div key={i} className="rounded-xl border border-gold/30 p-4"><div className="mb-3 h-36 rounded bg-white/10"/><p>Специалист {i}</p><p className="text-sm text-white/70">Специализация, опыт, рейтинг</p><div className="mt-3 flex gap-2 text-sm"><button>WhatsApp</button><button>Telegram</button><button>📞 Позвонить</button></div></div>)}</div><p className="mt-4 rounded bg-gold/20 p-3">Нужна помощь адвоката? Свяжитесь — ответим в ближайшее время</p></div></main>}
